@@ -1,0 +1,6 @@
+enable_testing()
+add_executable(test_world test_world.c)
+target_include_directories(test_world PRIVATE ${CMAKE_SOURCE_DIR}/include ${CMAKE_BINARY_DIR}/generated)
+target_link_libraries(test_world PRIVATE core strutils)
+add_test(NAME world_test COMMAND test_world)
+add_dependencies(test_world gen_msg)
