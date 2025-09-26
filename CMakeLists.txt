@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.12)
 project(OverengineeredHelloWorld
-    VERSION 1.0
+    VERSION 1.1
     DESCRIPTION "Entry for the 2nd school OverEngineered Hello World Championships"
     LANGUAGES C ASM_NASM)
 
